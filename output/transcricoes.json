@@ -1,0 +1,29 @@
+[
+  {
+    "id": "positivo",
+    "http": 200,
+    "duracao_segundos": 10.435,
+    "texto": "O treinamento de integração foi excelente. As orientações foram claras e a equipe respondeu a todas as perguntas.",
+    "palavras_referencia": 18,
+    "erros_palavra": 0,
+    "wer": 0.0
+  },
+  {
+    "id": "misto",
+    "http": 200,
+    "duracao_segundos": 11.311,
+    "texto": "Gostei do material de integração, mas o acesso à plataforma falhou 2 vezes. A equipe resolveu o problema rapidamente.",
+    "palavras_referencia": 19,
+    "erros_palavra": 1,
+    "wer": 0.05263157894736842
+  },
+  {
+    "id": "negativo",
+    "http": 200,
+    "duracao_segundos": 10.534,
+    "texto": "O sistema de inscrição travou durante o treinamento. Perdi meu progresso e fiquei frustrado com a falta de suporte.",
+    "palavras_referencia": 19,
+    "erros_palavra": 0,
+    "wer": 0.0
+  }
+]

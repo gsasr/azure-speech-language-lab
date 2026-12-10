@@ -1,0 +1,79 @@
+{
+  "kind": "KeyPhraseExtractionResults",
+  "results": {
+    "documents": [
+      {
+        "id": "referencia-positivo",
+        "keyPhrases": [
+          "integração",
+          "orientações",
+          "treinamento",
+          "equipe",
+          "perguntas"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "referencia-misto",
+        "keyPhrases": [
+          "integração",
+          "material",
+          "acesso",
+          "plataforma",
+          "equipe",
+          "problema"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "referencia-negativo",
+        "keyPhrases": [
+          "inscrição",
+          "sistema",
+          "treinamento",
+          "progresso",
+          "falta",
+          "suporte"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-positivo",
+        "keyPhrases": [
+          "integração",
+          "orientações",
+          "treinamento",
+          "equipe",
+          "perguntas"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-misto",
+        "keyPhrases": [
+          "integração",
+          "material",
+          "acesso",
+          "plataforma",
+          "equipe",
+          "problema"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-negativo",
+        "keyPhrases": [
+          "inscrição",
+          "sistema",
+          "treinamento",
+          "progresso",
+          "falta",
+          "suporte"
+        ],
+        "warnings": []
+      }
+    ],
+    "errors": [],
+    "modelVersion": "2022-10-01"
+  }
+}

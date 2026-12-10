@@ -1,0 +1,213 @@
+{
+  "kind": "SentimentAnalysisResults",
+  "results": {
+    "documents": [
+      {
+        "id": "referencia-positivo",
+        "sentiment": "positive",
+        "confidenceScores": {
+          "positive": 1.0,
+          "neutral": 0.0,
+          "negative": 0.0
+        },
+        "sentences": [
+          {
+            "sentiment": "positive",
+            "confidenceScores": {
+              "positive": 1.0,
+              "neutral": 0.0,
+              "negative": 0.0
+            },
+            "offset": 0,
+            "length": 43,
+            "text": "O treinamento de integração foi excelente. "
+          },
+          {
+            "sentiment": "neutral",
+            "confidenceScores": {
+              "positive": 0.14,
+              "neutral": 0.86,
+              "negative": 0.0
+            },
+            "offset": 43,
+            "length": 70,
+            "text": "As orientações foram claras e a equipe respondeu a todas as perguntas."
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "id": "referencia-misto",
+        "sentiment": "negative",
+        "confidenceScores": {
+          "positive": 0.05,
+          "neutral": 0.02,
+          "negative": 0.93
+        },
+        "sentences": [
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.0,
+              "neutral": 0.0,
+              "negative": 1.0
+            },
+            "offset": 0,
+            "length": 79,
+            "text": "Gostei do material de integração, mas o acesso à plataforma falhou duas vezes. "
+          },
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.1,
+              "neutral": 0.03,
+              "negative": 0.87
+            },
+            "offset": 79,
+            "length": 41,
+            "text": "A equipe resolveu o problema rapidamente."
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "id": "referencia-negativo",
+        "sentiment": "negative",
+        "confidenceScores": {
+          "positive": 0.0,
+          "neutral": 0.0,
+          "negative": 1.0
+        },
+        "sentences": [
+          {
+            "sentiment": "neutral",
+            "confidenceScores": {
+              "positive": 0.01,
+              "neutral": 0.59,
+              "negative": 0.41
+            },
+            "offset": 0,
+            "length": 53,
+            "text": "O sistema de inscrição travou durante o treinamento. "
+          },
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.0,
+              "neutral": 0.0,
+              "negative": 1.0
+            },
+            "offset": 53,
+            "length": 62,
+            "text": "Perdi meu progresso e fiquei frustrado com a falta de suporte."
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-positivo",
+        "sentiment": "positive",
+        "confidenceScores": {
+          "positive": 1.0,
+          "neutral": 0.0,
+          "negative": 0.0
+        },
+        "sentences": [
+          {
+            "sentiment": "positive",
+            "confidenceScores": {
+              "positive": 1.0,
+              "neutral": 0.0,
+              "negative": 0.0
+            },
+            "offset": 0,
+            "length": 43,
+            "text": "O treinamento de integração foi excelente. "
+          },
+          {
+            "sentiment": "neutral",
+            "confidenceScores": {
+              "positive": 0.14,
+              "neutral": 0.86,
+              "negative": 0.0
+            },
+            "offset": 43,
+            "length": 70,
+            "text": "As orientações foram claras e a equipe respondeu a todas as perguntas."
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-misto",
+        "sentiment": "negative",
+        "confidenceScores": {
+          "positive": 0.05,
+          "neutral": 0.02,
+          "negative": 0.93
+        },
+        "sentences": [
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.0,
+              "neutral": 0.0,
+              "negative": 1.0
+            },
+            "offset": 0,
+            "length": 76,
+            "text": "Gostei do material de integração, mas o acesso à plataforma falhou 2 vezes. "
+          },
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.1,
+              "neutral": 0.05,
+              "negative": 0.85
+            },
+            "offset": 76,
+            "length": 41,
+            "text": "A equipe resolveu o problema rapidamente."
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "id": "transcricao-negativo",
+        "sentiment": "negative",
+        "confidenceScores": {
+          "positive": 0.0,
+          "neutral": 0.0,
+          "negative": 1.0
+        },
+        "sentences": [
+          {
+            "sentiment": "neutral",
+            "confidenceScores": {
+              "positive": 0.01,
+              "neutral": 0.59,
+              "negative": 0.41
+            },
+            "offset": 0,
+            "length": 53,
+            "text": "O sistema de inscrição travou durante o treinamento. "
+          },
+          {
+            "sentiment": "negative",
+            "confidenceScores": {
+              "positive": 0.0,
+              "neutral": 0.0,
+              "negative": 1.0
+            },
+            "offset": 53,
+            "length": 62,
+            "text": "Perdi meu progresso e fiquei frustrado com a falta de suporte."
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "errors": [],
+    "modelVersion": "2025-01-01"
+  }
+}

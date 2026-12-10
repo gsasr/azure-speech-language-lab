@@ -1,0 +1,15 @@
+{
+  "RecognitionStatus": "Success",
+  "Offset": 700000,
+  "Duration": 87600000,
+  "DisplayText": "O treinamento de integração foi excelente.As orientações foram claras e a equipe respondeu a todas as perguntas.",
+  "NBest": [
+    {
+      "Confidence": 0.855312,
+      "Lexical": "o treinamento de integração foi excelente as orientações foram claras e a equipe respondeu a todas as perguntas",
+      "ITN": "o treinamento de integração foi excelente as orientações foram claras e a equipe respondeu a todas as perguntas",
+      "MaskedITN": "o treinamento de integração foi excelente as orientações foram claras e a equipe respondeu a todas as perguntas",
+      "Display": "O treinamento de integração foi excelente. As orientações foram claras e a equipe respondeu a todas as perguntas."
+    }
+  ]
+}

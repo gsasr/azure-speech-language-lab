@@ -1,0 +1,15 @@
+{
+  "RecognitionStatus": "Success",
+  "Offset": 1100000,
+  "Duration": 96800000,
+  "DisplayText": "Gostei do material de integração, mas o acesso à plataforma falhou 2 vezes.A equipe resolveu o problema rapidamente.",
+  "NBest": [
+    {
+      "Confidence": 0.91249394,
+      "Lexical": "gostei do material de integração mas o acesso à plataforma falhou duas vezes a equipe resolveu o problema rapidamente",
+      "ITN": "gostei do material de integração mas o acesso à plataforma falhou 2 vezes a equipe resolveu o problema rapidamente",
+      "MaskedITN": "gostei do material de integração mas o acesso à plataforma falhou 2 vezes a equipe resolveu o problema rapidamente",
+      "Display": "Gostei do material de integração, mas o acesso à plataforma falhou 2 vezes. A equipe resolveu o problema rapidamente."
+    }
+  ]
+}

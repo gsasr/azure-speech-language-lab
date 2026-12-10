@@ -1,0 +1,15 @@
+{
+  "RecognitionStatus": "Success",
+  "Offset": 700000,
+  "Duration": 88000000,
+  "DisplayText": "O sistema de inscrição travou durante o treinamento.Perdi meu progresso e fiquei frustrado com a falta de suporte.",
+  "NBest": [
+    {
+      "Confidence": 0.89248157,
+      "Lexical": "o sistema de inscrição travou durante o treinamento perdi meu progresso e fiquei frustrado com a falta de suporte",
+      "ITN": "o sistema de inscrição travou durante o treinamento perdi meu progresso e fiquei frustrado com a falta de suporte",
+      "MaskedITN": "o sistema de inscrição travou durante o treinamento perdi meu progresso e fiquei frustrado com a falta de suporte",
+      "Display": "O sistema de inscrição travou durante o treinamento. Perdi meu progresso e fiquei frustrado com a falta de suporte."
+    }
+  ]
+}

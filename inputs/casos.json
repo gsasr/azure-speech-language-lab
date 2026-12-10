@@ -1,0 +1,17 @@
+[
+  {
+    "id": "positivo",
+    "texto": "O treinamento de integração foi excelente. As orientações foram claras e a equipe respondeu a todas as perguntas.",
+    "rotulo_esperado": "positive"
+  },
+  {
+    "id": "misto",
+    "texto": "Gostei do material de integração, mas o acesso à plataforma falhou duas vezes. A equipe resolveu o problema rapidamente.",
+    "rotulo_esperado": "mixed"
+  },
+  {
+    "id": "negativo",
+    "texto": "O sistema de inscrição travou durante o treinamento. Perdi meu progresso e fiquei frustrado com a falta de suporte.",
+    "rotulo_esperado": "negative"
+  }
+]
